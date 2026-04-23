@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "title": "Offline post one",
+    "body": "This fallback post is used when the JSONPlaceholder API is not reachable during automation runs."
+  },
+  {
+    "id": 2,
+    "title": "Offline post two",
+    "body": "The application can continue operating with local data and still save structured Notepad files."
+  },
+  {
+    "id": 3,
+    "title": "Offline post three",
+    "body": "Dynamic icon grounding remains the same regardless of whether data is loaded online or offline."
+  },
+  {
+    "id": 4,
+    "title": "Offline post four",
+    "body": "Retry logic is applied to detection and launch to improve robustness under noisy desktop conditions."
+  },
+  {
+    "id": 5,
+    "title": "Offline post five",
+    "body": "The system saves text files using deterministic names and conflict-safe suffix behavior."
+  },
+  {
+    "id": 6,
+    "title": "Offline post six",
+    "body": "Annotated screenshots provide evidence of successful grounding in changing icon positions."
+  },
+  {
+    "id": 7,
+    "title": "Offline post seven",
+    "body": "Open-vocabulary primary detection can be disabled if model dependencies are unavailable locally."
+  },
+  {
+    "id": 8,
+    "title": "Offline post eight",
+    "body": "Fallback methods use OCR and template matching to recover detection when primary fails."
+  },
+  {
+    "id": 9,
+    "title": "Offline post nine",
+    "body": "Each post is typed as title plus body and then saved to the target desktop directory."
+  },
+  {
+    "id": 10,
+    "title": "Offline post ten",
+    "body": "This final fallback record ensures the task requirement of processing ten posts is always testable."
+  }
+]
