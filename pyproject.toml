@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tjm-vision-automation"
+version = "0.1.0"
+description = "Vision-based desktop automation with dynamic icon grounding on Windows"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "numpy>=1.26.0",
+  "opencv-python>=4.10.0",
+  "pillow>=10.4.0",
+  "pyautogui>=0.9.54",
+  "pygetwindow>=0.0.9",
+  "pywinauto>=0.6.9",
+  "requests>=2.32.0",
+  "customtkinter>=5.2.0",
+]
+
+[project.optional-dependencies]
+packaging = [
+  "pyinstaller>=6.12.0",
+]
+
+[project.scripts]
+tjm-vision = "tjm_vision_automation.main:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.uv]
+package = true
